@@ -1,0 +1,6 @@
+{
+  "name": "جدول المواعيد",
+  "description": "جدول مواعيد وورديات ذكي بالعربية على نمط الجداول المنظمة مع كشف التعارضات وحساب الساعات والتصدير كصورة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

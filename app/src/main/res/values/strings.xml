@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">جدول المواعيد</string>
+    <string name="app_subtitle">جدول الورديات الذكي</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_table">الجدول</string>
+    <string name="nav_timeline">الخط الزمني</string>
+    <string name="nav_insights">التحليلات</string>
+    <string name="nav_manage">الإدارة</string>
+
+    <!-- Actions -->
+    <string name="action_add_shift">إضافة وردية</string>
+    <string name="action_add_day">إضافة يوم</string>
+    <string name="action_add_column">إضافة قسم</string>
+    <string name="action_add_employee">إضافة موظف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_save">حفظ التغييرات</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_share">مشاركة الجدول</string>
+    <string name="action_export_image">تصدير كصورة</string>
+    <string name="action_export_text">مشاركة كنص</string>
+    <string name="action_export_csv">تصدير CSV</string>
+    <string name="action_copy_day">نسخ اليوم</string>
+    <string name="action_reset_search">مسح البحث</string>
+    <string name="action_clear_filter">عرض الكل</string>
+    <string name="action_density_toggle">تبديل الكثافة</string>
+    <string name="action_restore_default">استعادة الجدول الأصلي</string>
+    <string name="action_duplicate">نسخ إلى يوم آخر</string>
+    <string name="action_sort_time">ترتيب زمني ذكي</string>
+
+    <!-- Labels -->
+    <string name="search_hint">ابحث باسم الموظف أو الملاحظة…</string>
+    <string name="empty_slot_hint">اضغط لإضافة</string>
+    <string name="label_day">اليوم</string>
+    <string name="label_column">القسم / المجموعة</string>
+    <string name="label_employee">الموظف</string>
+    <string name="label_start_time">وقت البداية</string>
+    <string name="label_end_time">وقت النهاية</string>
+    <string name="label_note">ملاحظة (اختياري)</string>
+    <string name="label_supervisor">تابع لـ (اختياري)</string>
+    <string name="label_no_supervisor">بدون تبعية</string>
+    <string name="label_hours">ساعة</string>
+    <string name="label_shifts">وردية</string>
+    <string name="label_conflicts">تعارض</string>
+    <string name="label_warnings">تنبيه</string>
+    <string name="label_total_hours">إجمالي الساعات</string>
+    <string name="label_staff_count">عدد الموظفين</string>
+    <string name="label_daily_coverage">التغطية اليومية</string>
+    <string name="label_show_classic">نمط الجدول</string>
+    <string name="label_show_smart">مؤشرات ذكية</string>
+    <string name="label_overnight">يمتد لبعد منتصف الليل</string>
+    <string name="label_order_note">ترتيب الأوقات محفوظ كما أُدخل</string>
+
+    <!-- Empty & Error States -->
+    <string name="empty_schedule_title">لا توجد أيام في الجدول</string>
+    <string name="empty_schedule_desc">اضغط على إضافة يوم لبدء بناء جدول المواعيد.</string>
+    <string name="empty_insights_conflicts">لا توجد تعارضات زمنية حالياً</string>
+    <string name="empty_search_title">لا توجد نتائج مطابقة</string>
+    <string name="empty_search_desc">جرّب البحث باسم موظف آخر أو امسح التصفية.</string>
+    <string name="error_empty_name">يرجى إدخال اسم الموظف</string>
+    <string name="error_invalid_time">يرجى اختيار وقت بداية ونهاية مختلفين</string>
+    <string name="error_generic">حدث خطأ أثناء حفظ البيانات. حاول مجدداً.</string>
+    <string name="msg_saved">تم الحفظ بنجاح</string>
+    <string name="msg_deleted">تم الحذف بنجاح</string>
+    <string name="msg_day_copied">تم نسخ ورديات اليوم بنجاح</string>
+    <string name="msg_column_renamed">تم تحديث اسم القسم</string>
+    <string name="msg_employee_synced">تم تحديث اسم الموظف في جميع الورديات</string>
+    <string name="msg_share_error">تعذّر مشاركة الملف على هذا الجهاز</string>
+    <string name="msg_sorted">تم ترتيب ورديات الجدول زمنياً</string>
+    <string name="msg_restored">تمت استعادة الجدول الأصلي</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_search">بحث</string>
+    <string name="cd_share">مشاركة</string>
+    <string name="cd_more">خيارات إضافية</string>
+    <string name="cd_add_shift">إضافة وردية جديدة</string>
+    <string name="cd_conflict_warning">تنبيه تعارض زمني</string>
+    <string name="cd_long_shift">تنبيه وردية طويلة</string>
+    <string name="cd_linked_staff">موظف تابع لمشرف</string>
+    <string name="cd_edit_shift">تعديل الوردية</string>
+    <string name="cd_delete_shift">حذف الوردية</string>
+</resources>
